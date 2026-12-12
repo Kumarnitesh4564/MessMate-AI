@@ -2,6 +2,7 @@ import { Routes, Route } from 'react-router-dom';
 import MainLayout from '../layouts/MainLayout';
 import LandingPage from '../pages/LandingPage';
 import ExploreMessesPage from '../pages/ExploreMessesPage';
+import MessDetailsPage from '../pages/MessDetailsPage';
 import PlaceholderPage from '../pages/PlaceholderPage';
 
 export default function AppRoutes() {
@@ -10,15 +11,7 @@ export default function AppRoutes() {
       <Route element={<MainLayout />}>
         <Route path="/" element={<LandingPage />} />
         <Route path="/explore" element={<ExploreMessesPage />} />
-        <Route
-          path="/mess/:id"
-          element={
-            <PlaceholderPage
-              title="Mess & Daily Menu Details"
-              description="Complete lunch/dinner menus, per-item prices, and full-meal nutrition breakdown will be built in Phase 2."
-            />
-          }
-        />
+        <Route path="/mess/:id" element={<MessDetailsPage />} />
         <Route
           path="/ai-assistant"
           element={
