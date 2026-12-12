@@ -1,5 +1,10 @@
+import { UserProvider } from './context/UserContext';
 import AppRoutes from './routes/AppRoutes';
 
 export default function App() {
-  return <AppRoutes />;
+  return (
+    <UserProvider>
+      <AppRoutes />
+    </UserProvider>
+  );
 }
