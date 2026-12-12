@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router-dom';
 import MainLayout from '../layouts/MainLayout';
 import LandingPage from '../pages/LandingPage';
+import ExploreMessesPage from '../pages/ExploreMessesPage';
 import PlaceholderPage from '../pages/PlaceholderPage';
 
 export default function AppRoutes() {
@@ -8,15 +9,7 @@ export default function AppRoutes() {
     <Routes>
       <Route element={<MainLayout />}>
         <Route path="/" element={<LandingPage />} />
-        <Route
-          path="/explore"
-          element={
-            <PlaceholderPage
-              title="Explore Messes"
-              description="Full search, budget filters, Veg/Non-Veg toggles, and sorting will be built in Phase 2."
-            />
-          }
-        />
+        <Route path="/explore" element={<ExploreMessesPage />} />
         <Route
           path="/mess/:id"
           element={
