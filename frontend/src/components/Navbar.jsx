@@ -31,6 +31,9 @@ export default function Navbar() {
           <NavLink to="/explore" className={navLinkClass}>
             Explore Messes
           </NavLink>
+          <NavLink to="/compare" className={navLinkClass}>
+            Compare
+          </NavLink>
           <NavLink to="/ai-assistant" className={navLinkClass}>
             <span className="inline-flex items-center gap-1.5">
               <Sparkles className="h-4 w-4 text-orange-500" />
@@ -83,6 +86,13 @@ export default function Navbar() {
               className={navLinkClass}
             >
               Explore Messes
+            </NavLink>
+            <NavLink
+              to="/compare"
+              onClick={() => setMobileMenuOpen(false)}
+              className={navLinkClass}
+            >
+              Compare Messes
             </NavLink>
             <NavLink
               to="/ai-assistant"

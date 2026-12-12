@@ -3,6 +3,7 @@ import MainLayout from '../layouts/MainLayout';
 import LandingPage from '../pages/LandingPage';
 import ExploreMessesPage from '../pages/ExploreMessesPage';
 import MessDetailsPage from '../pages/MessDetailsPage';
+import MessComparisonPage from '../pages/MessComparisonPage';
 import PlaceholderPage from '../pages/PlaceholderPage';
 
 export default function AppRoutes() {
@@ -12,6 +13,7 @@ export default function AppRoutes() {
         <Route path="/" element={<LandingPage />} />
         <Route path="/explore" element={<ExploreMessesPage />} />
         <Route path="/mess/:id" element={<MessDetailsPage />} />
+        <Route path="/compare" element={<MessComparisonPage />} />
         <Route
           path="/ai-assistant"
           element={
