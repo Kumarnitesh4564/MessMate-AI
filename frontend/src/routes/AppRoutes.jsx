@@ -5,6 +5,7 @@ import ExploreMessesPage from '../pages/ExploreMessesPage';
 import MessDetailsPage from '../pages/MessDetailsPage';
 import MessComparisonPage from '../pages/MessComparisonPage';
 import CustomerDashboardPage from '../pages/CustomerDashboardPage';
+import AiAssistantPage from '../pages/AiAssistantPage';
 import PlaceholderPage from '../pages/PlaceholderPage';
 
 export default function AppRoutes() {
@@ -16,15 +17,7 @@ export default function AppRoutes() {
         <Route path="/mess/:id" element={<MessDetailsPage />} />
         <Route path="/compare" element={<MessComparisonPage />} />
         <Route path="/dashboard" element={<CustomerDashboardPage />} />
-        <Route
-          path="/ai-assistant"
-          element={
-            <PlaceholderPage
-              title="AI Meal Assistant"
-              description="Natural-language meal recommendations powered by OpenAI and real mess data will be built in Phase 6."
-            />
-          }
-        />
+        <Route path="/ai-assistant" element={<AiAssistantPage />} />
         <Route
           path="/login"
           element={
